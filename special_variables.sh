@@ -1,2 +1,7 @@
 echo "all agrs passes:$@"
 echo "no.of agrs passesd:$#"
+echo "first varibale:$1"
+echo "script name:$0"
+echo "user name:$USER"
+echo "home directory:$HOME"
+echo "ppid:$PPID"
