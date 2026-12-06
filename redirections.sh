@@ -14,6 +14,6 @@ validate(){
         echo "{$2} s" | tee -a $log_file
     fi
 }
-dnf install mysql -y &>>$log_file
-validate $? "mysql installation"
+dnf install nginx -y &>>$log_file
+validate $? "nginx installation"
 echo "script end time: $(date +'%F %T')"
