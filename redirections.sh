@@ -16,4 +16,4 @@ validate(){
 }
 dnf install mysql -y &>>$log_file
 validate $? "mysql installation
-echo "script end time: $(date +"%F %T")"
+echo "script end time: $(date +'%F %T')"
