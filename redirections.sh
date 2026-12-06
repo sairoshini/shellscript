@@ -6,7 +6,7 @@ if [ $user_id -ne 0 ]; then
 fi
 mkdir -p $logs_folder
 echo "proceeding"
-echo "script ex start time : $(date +%F %T)"
+echo "script ex start time: $(date +"%F %T")"
 validate(){
     if [ $1 -ne 0 ]; then
         echo "{$2} f" | tee -a $log_file
@@ -16,4 +16,4 @@ validate(){
 }
 dnf install mysql -y &>>$log_file
 validate $? "mysql installation
-echo "script end time : $(date +%F %T)"
+echo "script end time: $(date +"%F %T")"
