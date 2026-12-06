@@ -1,4 +1,4 @@
-user_id=$(uid -u)
+user_id=$(id -u)
 logs_folder='/var/log/shellscript'
 log_file="${logs_folder}/${0}.log"
 if [ user_id -ne 0 ]; then
