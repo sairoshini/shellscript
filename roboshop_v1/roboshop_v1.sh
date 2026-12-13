@@ -3,7 +3,7 @@
 ami_id="ami-0055977a6e828a4f4"
 instance_type="t3.micro"
 domain_name="shiros.store"
-hosted_zone_id="Z01595761DU8O4AX48D6A"
+hosted_zone_id="Z05855393DBLFU4ENFDHC"
 
 for instance in $@
 do
